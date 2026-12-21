@@ -1,0 +1,14 @@
+# Credentials & secrets
+service_account.json
+*.JSON
+
+
+# Local scraper output
+folder/
+*.csv
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/

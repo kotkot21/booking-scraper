@@ -1,3 +1,0 @@
-seleniumbase
-gspread
-google-auth
